@@ -47,5 +47,9 @@ make install
 
 ## 更新日志
 
+### 2026.12.17（1.0.1）更新应用图标与 Fastlane 元数据
+- 替换专属矢量应用图标（`ic_launcher.xml`），移除原复用图标。
+- 新增 `fastlane/metadata/android/en-US/` 商店元数据及 `512x512` `icon.png`，支持 F-Droid、IzzyOnDroid、Komi Store 等第三方商店识别图标与简介。
+
 ### 2026.12.17（1.0.0）首次发布
 - 基于 `libxposed:api:102.0.0` 实现对 ColorOS / 一加桌面（`OplusLauncher`）快捷方式启动动画的通用屏蔽，不影响普通应用图标启动动画。

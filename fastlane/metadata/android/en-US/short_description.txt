@@ -1,0 +1,1 @@
+Disable icon zoom and splash animations for shortcuts on OplusLauncher.

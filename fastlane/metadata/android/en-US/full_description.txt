@@ -1,0 +1,1 @@
+An Xposed module (libxposed API 102) that disables icon zoom-in and splash transition animations when launching home screen shortcuts on OnePlus / ColorOS OplusLauncher (com.android.launcher), while keeping normal app launch animations untouched.
